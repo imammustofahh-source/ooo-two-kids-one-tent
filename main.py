@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-# Warm, usable auto-reply; specific numbers, turn in the last clause.
+# Warm, usable auto-reply; specific numbers, coffee turn at the end.
 ENTRY = "Away until Monday with 2 kids, 1 tent, and zero signal; if it's urgent, it'll still be urgent Tuesday, coffee's on me."
 assert len(ENTRY) <= 120
 
